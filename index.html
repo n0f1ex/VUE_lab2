@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Lab: OOP & Async</title>
+</head>
+<body>
+    <h1>JavaScript OOP & Async</h1>
+    
+    <section id="async-section">
+        <h2>Async</h2>
+        <button onclick="showVisitCount()">Счётчик</button>
+        <button onclick="loadImagesOrdered(IMAGE_URLS)">Картинки (последовательно)</button>
+        <button onclick="loadImagesUnordered(IMAGE_URLS)">Картинки (параллельно)</button>
+        <button onclick="checkIPsInteractive()">Проверить IP</button>
+        <div id="images-container"></div>
+    </section>
+    
+
+    <section id="oop-section">
+        <h2>OOP</h2>
+        <button onclick="testUserClass()">User (class)</button>
+        <button onclick="testUserFunction()">User (function)</button>
+        <button onclick="testStudent()">Student</button>
+        <button onclick="testArrayReverse()">Array.reverse()</button>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
